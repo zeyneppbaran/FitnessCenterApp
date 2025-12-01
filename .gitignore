@@ -1,0 +1,26 @@
+## Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.vsidx
+*.vspscc
+*.vssscc
+*.dbmdl
+*.dbproj.schemaview
+*.jfm
+*.pfx
+*.publishsettings
+bin/
+obj/
+*.dll
+*.exe
+*.cache
+FileContentIndex/
+
+## ASP.NET
+project.lock.json
+project.fragment.lock.json
+artifacts/
+wwwroot/lib/
